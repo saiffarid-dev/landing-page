@@ -1,6 +1,6 @@
 # Web Design Landing Page
 
-A modern desktop-based landing page built using HTML5 and CSS3. This project includes a navigation bar, hero section, search box, login form, and call-to-action button with a clean user interface.
+A modern desktop-based landing page built using HTML5 and CSS3. This project features a clean and visually appealing user interface with a navigation bar, hero section, search box, login form, and call-to-action button.
 
 ## Features
 
@@ -21,7 +21,7 @@ A modern desktop-based landing page built using HTML5 and CSS3. This project inc
 ## Project Structure
 
 ```text
-Web-Design-Landing-Page/
+landing-page/
 │
 ├── media/
 ├── screenshots/
@@ -38,11 +38,11 @@ Web-Design-Landing-Page/
 
 ## Live Demo
 
-🔗 https://saifpydev.github.io/full-stack-mini-projects/Frontend-Projects/Web-Design-Landing-Page/
+🔗 https://saiffarid-dev.github.io/landing-page/
 
 ## Source Code
 
-🔗 https://github.com/Saifpydev/full-stack-mini-projects/tree/master/Frontend-Projects/Web-Design-Landing-Page
+🔗 https://github.com/saiffarid-dev/landing-page
 
 ## Learning Outcomes
 
@@ -61,10 +61,10 @@ Through this project, I practiced:
 
 ## Note
 
-This project is designed for desktop view and was created for learning and portfolio purposes.
+This project is designed for desktop view only and was created for learning and portfolio purposes.
 
 ## Author
 
 **Saif Farid**
 
-GitHub: https://github.com/Saifpydev
+GitHub: https://github.com/saiffarid-dev
